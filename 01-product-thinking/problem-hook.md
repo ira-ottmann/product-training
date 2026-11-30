@@ -8,45 +8,53 @@
 
 **Path:** _StreamLine Spotlight (B2C) · RouteLogic Velocity (B2B) · my own initiative_
 
-_One line on why you picked it._
+_Route Logic Velocity._
 
 ## 2. The strategic crisis
 
 _The big-picture business risk. If the company does nothing for 12 months, what happens to its market position?_
 
-> If we do nothing for 12 months, the company will…
+> If we do nothing for 12 months, the company will risk losing enterprise customers and market share as frustrated coordinators and their organizations move to leaner competitors.
 
 ## 3. The moment of misery
 
 _The specific point where the product fails the user, forcing a manual workaround (Google, spreadsheets, group texts, a competitor)._
 
-> The user is currently forced to…
+> The user is currently forced to track and coordinate logistics work in spreadsheets or other workarounds because Velocity makes the process too administratively cumbersome.
 
 ## 4. Problem hook
 
 _One urgent sentence fusing the business risk and the user pain, your pitch for why this is the most important thing to work on right now._
 
-> We must solve [business risk] by addressing [user pain]…
+> We must protect enterprise customers and market position by removing the administrative burden that forces frontline coordinators to manage logistics work outside Velocity.
 
 ## 5. Value proposition
 
 _Who it's for, the new value, and why it's urgent to launch now._
 
-> For **[who]**, we will **[value]** because **[urgent why]**.
+> For frontline coordinators at enterprise accounts, we will make logistics work faster and easier to manage in Velocity, reducing the need for spreadsheet workarounds, because the current administrative burden is pushing customers toward leaner competitors.
 
 ## 6. Cold-read self-review
 
 _Read your hook back as a skeptical stakeholder. If you don't feel the urgency, that's your data._
 
-| Question | Your answer |
-|---|---|
-| Is the business risk high-stakes enough to justify a new initiative? | _____ |
-| Is the moment of misery systemic, or just an edge case? | _____ |
-| Does the value proposition actually remove the obstacle? | _____ |
-
+Question
+Skeptical stakeholder’s answer
+Is the business risk high-stakes enough to justify a new initiative?
+Potentially.
+ Enterprise churn and lost market position are serious risks, but the brief needs evidence—such as renewal risk, churn, or competitive losses—to show the scale.
+Is the moment of misery systemic, or just an edge case?
+It sounds recurring among frontline coordinators, but its reach is unproven.
+ Confirm how many users face it and how often they rely on workarounds.
+Does the value proposition actually remove the obstacle?
+Not yet specific enough.
+ “Make logistics work faster and easier” is an outcome; name the administrative steps the initiative will eliminate or simplify, and how success will be measured.
+ 
 ## 7. Finalized hypothesis _(complete in Module 3)_
 
-> Based on [qual + quant evidence], I believe that [solving X] for [persona] will result in [outcome], as measured by a [X%] change in [success metric]. I will protect [guardrail metric] and make a go/no-go decision after [decision window].
+Based on coordinator interviews and workflow data confirming that administrative steps drive spreadsheet workarounds, I believe that simplifying those steps for frontline coordinators at enterprise accounts will reduce median time spent completing key logistics workflows by 20%, as measured by a 20% decrease in median workflow completion time. I will protect on-time dispatch and error rates and make a go/no-go decision after an 8-week pilot.
+
+The 20% target and 8-week window are starting assumptions—not evidence from the brief. Check that the pilot can measure them reliably before committing.
 
 ## Link to full artifact
 
