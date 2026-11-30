@@ -58,4 +58,4 @@ The 20% target and 8-week window are starting assumptions—not evidence from th
 
 ## Link to full artifact
 
-_[link to your Problem Hook Builder export]_
+[Visit Github](01-product-thinking/problem-hook.md)
