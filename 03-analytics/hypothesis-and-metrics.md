@@ -17,29 +17,20 @@ Guardrail		_____	_____
 
 ## Success metrics
 
-Metric
-Type
-Target
-Why it matters
-Daily dispatch workflows completed end-to-end in Velocity
-North-star
-20% relative increase
+Metric: Daily dispatch workflows completed end-to-end in Velocity
+Type: North Star
+Target: 20% relative increase
+ from the validated baseline. The snapshot reports 
+18%
+ reaching “File Daily Report”; if that is the same measure and denominator, the provisional target is about 
+22%
+Why it matters: 
  from the validated baseline. The snapshot reports 
 18%
  reaching “File Daily Report”; if that is the same measure and denominator, the provisional target is about 
 22%
 .
 Shows whether more coordinators can complete the workflow in the product, rather than dropping off or relying on workarounds.
-Median completion time for the selected workflow
-Leading indicator
-20% decrease
- from the measured pre-pilot baseline.
-Tests whether simplifying the targeted steps reduces the administrative burden. Validate instrumentation and the baseline before locking the target.
-On-time dispatch and workflow error/rework rates
-Guardrail
-No material deterioration
- versus baseline. Set an acceptable tolerance before the pilot.
-Ensures faster completion does not come at the cost of dispatch reliability or accuracy.
 
 
  Measurement note: The 18% figure is the share reaching “File Daily Report” in the supplied funnel. Confirm it is a reliable baseline for the selected workflow before using the provisional ~22% target.
