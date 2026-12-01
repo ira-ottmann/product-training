@@ -6,12 +6,29 @@
 
 ## Finalized product hypothesis
 
-> Based on [qual + quant evidence], I believe that [solving X] for [persona] will result in [outcome], as measured by a [X%] change in [success metric]. I will protect [guardrail metric] and make a go/no-go decision after [decision window].
+> Finalized product hypothesis
+Based on [qual + quant evidence], I believe that [solving X] for [persona] will result in [outcome], as measured by a [X%] change in [success metric]. I will protect [guardrail metric] and make a go/no-go decision after [decision window].
+
+Success metrics
+Metric	Type	Target	Why it matters
+North-star		_____	_____
+Leading indicator		_____	_____
+Guardrail		_____	_____
 
 ## Success metrics
 
 | Metric | Type | Target | Why it matters |
 |---|---|---|---|
-| _North-star_ | | _____ | _____ |
-| _Leading indicator_ | | _____ | _____ |
-| _Guardrail_ | | _____ | _____ |
+| _North-star_ | | 	
+20% relative increase
+ from the validated baseline. The snapshot reports 
+18%
+ reaching “File Daily Report”; if that is the same measure and denominator, the provisional target is about 
+22% | Shows whether more coordinators can complete the workflow in the product, rather than dropping off or relying on workarounds. |
+| _Leading indicator_ | | 	
+20% decrease
+ from the measured pre-pilot baseline. | Tests whether simplifying the targeted steps reduces the administrative burden. Validate instrumentation and the baseline before locking the target. |
+| _Guardrail_ | | No material deterioration
+ versus baseline. Set an acceptable tolerance before the pilot. | Ensures faster completion does not come at the cost of dispatch reliability or accuracy. |
+
+ Measurement note: The 18% figure is the share reaching “File Daily Report” in the supplied funnel. Confirm it is a reliable baseline for the selected workflow before using the provisional ~22% target.
