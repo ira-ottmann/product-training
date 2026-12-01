@@ -40,8 +40,6 @@ Target:
  Wy it matters:
  Tests whether simplifying the targeted steps reduces the administrative burden. Validate instrumentation and the baseline before locking the target.
 
- Measurement note: The 18% figure is the share reaching “File Daily Report” in the supplied funnel. Confirm it is a reliable baseline for the selected workflow before using the provisional ~22% target.
-
  Metric: On-time dispatch and workflow error/rework rates
  Type: Guardrail
  Target: No material deterioration
