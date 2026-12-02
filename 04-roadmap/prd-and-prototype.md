@@ -6,9 +6,9 @@
 
 ## Responses
 
-- **The "Now" feature I'm scoping (name + one-line core description):** _(not filled in)_
-- **My finalized Must-Haves (after overriding the AI):** _(not filled in)_
-- **What I demoted from Must → Should/Won't, and why:** _(not filled in)_
-- **One thing my PRD makes explicit that a vague brief would have missed:** _(not filled in)_
-- **Where the prototype revealed a gap in my PRD logic (what I updated):** _(not filled in)_
+- **The "Now" feature I'm scoping (name + one-line core description):** Guided Daily Dispatch Completion — guide coordinators through the selected dispatch workflow so more can complete it in Velocity and file the daily report.
+- **My finalized Must-Haves (after overriding the AI):** Show the required steps and their completion status; allow coordinators to resume an incomplete workflow; validate required information before submission; confirm when the daily report is filed.
+- **What I demoted from Must → Should/Won't, and why:** Demoted workflow analytics and customizable checklists to Should so the first release can focus on end-to-end completion. Excluded automation of dispatch decisions from this scope because it would add complexity and needs separate validation.
+- **One thing my PRD makes explicit that a vague brief would have missed:** The success outcome is a dispatch workflow completed end-to-end in Velocity—not simply faster interaction with the feature. Measure completion against a validated baseline, with a provisional target of a 20% relative increase. Treat ~22% as provisional only if the reported 18% funnel figure has the same definition and denominator.
+- **Where the prototype revealed a gap in my PRD logic (what I updated):**  Example to verify against your prototype: The prototype exposed uncertainty about what happens when required information is missing, so I added a validation and recovery state to the requirements.
 - **My shareable prototype URL:** _(not filled in)_
