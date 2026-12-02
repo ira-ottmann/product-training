@@ -7,12 +7,29 @@
 ## High-level product roadmap
 
 _Future direction, key milestones, and phased execution over time._
+<img width="823" height="393" alt="image" src="https://github.com/user-attachments/assets/d7011955-9fe8-4336-9894-f66ecbd6d2a8" />
 
 _____
 
 ## PRD snippets
 
 _The key elements of your simplified PRD._
+NOW
+Pilot (4 weeks, 3 accounts)
+B1 · One-Click Compliance Checklist
+B5 · Step Progress Indicator
+
+NEXT
+GA Release (weeks 5-8)
+B2 · Smart Daily Report Auto-Fill
+B4 · Mobile-First Coordinator Dashboard
+
+
+LATER
+backlog
+B3 · Shift Handoff Wizard
+B9 · Compliance Audit Trail Export
+B10 · In-App Coordinator Training
 
 _____
 
